@@ -885,3 +885,12 @@ CAS race, `ddee22a`'s legacy-deadline arming, excelsior's owner-binding
 403) plus contract tests for the pack catalogue, credit exhaustion, and the
 webhook's signature/payment/livemode gates. See
 `test/*.test.js` file headers for what each regression is guarding and why.
+
+## License
+
+The Arcaeon Software License and Intellectual Property Notice, effective
+1 December 2026. See [LICENSE](LICENSE). It is also published at
+[arcaeon.io/license](https://arcaeon.io/license). Anyone may read this code.
+Running a witness built on it, using it in something that is sold, or hosting
+it for others needs a written license from Arcaeon (section 3 of the license).
+Using the hosted Arcaeon witness is covered by the Witness Terms of Service.
